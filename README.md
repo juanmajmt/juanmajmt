@@ -1,18 +1,18 @@
 # Juan Manuel Trasarti
 
-**Integrations & automation with n8n, APIs and AI** · Argentina · remote, EST hours
+**Integrations & automation with n8n, APIs and AI** · Argentina · remote, EST hours  
 Final-year Informatics Engineering student (Universidad de Palermo) · English C2
 
 I design systems that connect services and I keep them running in production: webhooks, REST APIs, n8n, PostgreSQL and LLMs, with Claude Code as a daily tool.
 
 ## Projects
 
-**[WhatsApp operations platform](https://github.com/juanmajmt/pehuenche-operaciones)** — in production
-Drivers of a passenger transport company report by WhatsApp; messages are transcribed, classified with AI and routed to the right department in seconds.
+**[WhatsApp operations platform](https://github.com/juanmajmt/pehuenche-operaciones)** — in production  
+Drivers of a passenger transport company report by WhatsApp; messages are transcribed, classified with AI and routed to the right department in seconds.  
 `n8n` `WhatsApp Cloud API` `Claude API` `Whisper` `PostgreSQL` `Node.js` `Docker`
 
-**AI video generation and content workflows** — in use
-A Python pipeline that produces Instagram content for a food-service company: AI-generated image and video, voice and music, editing with ffmpeg and OpenCV, a trend radar and publishing through the official API.
+**AI video generation and content workflows** — in use  
+A Python pipeline that produces Instagram content for a food-service company: AI-generated image and video, voice and music, editing with ffmpeg and OpenCV, a trend radar and publishing through the official API.  
 `Python` `OpenCV` `ffmpeg` `Instagram API` `ElevenLabs`
 
 ## Why most of my code is private
